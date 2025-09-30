@@ -21,11 +21,11 @@ This creates a fat jar at `target/employee-pensions-cli-1.0.0-shaded.jar`.
 ## Run
 ```bash
 # List employees JSON
-java -jar target/employee-pensions-cli-1.0.0-shaded.jar list-employees-json
+mvn -q exec:java -Dexec.args="list-employees-json"
 
 # Upcoming enrollees JSON
-java -jar target/employee-pensions-cli-1.0.0-shaded.jar upcoming-enrollees-json
-```
+mvn -q exec:java -Dexec.args="upcoming-enrollees-json" -Dtoday=2025-12-31
+```  
 
 ## Data
 In-memory data is defined in `DataStore` with the six employees from the lab handout.
